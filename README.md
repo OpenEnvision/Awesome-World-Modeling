@@ -3685,6 +3685,7 @@ Reading the table: the top half trades **fidelity against control** (diffusion v
 
 | Model | Venue | Architecture | Domain | Links |
 |-------|-------|-------------|--------|-------|
+| **Look Back (RLB)** | arXiv 2026 | Learns counterfactual world models that predict the outcome of alternative actions under the same environmental randomness, and uses them as policy-gradient baselines to separate action effects from luck. | Model-based control | [![arXiv](https://img.shields.io/badge/arXiv-2611.29259-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2611.29259) [![GitHub](https://img.shields.io/badge/GitHub-Code-181717?logo=github&logoColor=white)](https://github.com/ToghrulAbbasov19/look-back) |
 | **CLAW** | arXiv 2026 | Amortizes world-model adaptation with a hypernetwork that generates low-rank parameter updates from a small batch of test-time transitions across changing dynamics and embodiments. | Model-based control | [![arXiv](https://img.shields.io/badge/arXiv-2609.12278-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2609.12278) |
 | **StyleDrive** | arXiv 2026 | Combines history-conditioned latent consistency, disentangled ego-environment interactions, and trajectory-relative policy optimization for closed-loop driving with multiple behavior styles. | Model-based control | [![arXiv](https://img.shields.io/badge/arXiv-2609.03225-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2609.03225) |
 | **Offline MBRL for Incentives** | arXiv 2026 | Learns user-feedback and advertising-revenue dynamics for conservative incentive-allocation policy learning, with independent counterfactual scoring and evaluation on industrial logs and online trials. | Model-based control | [![arXiv](https://img.shields.io/badge/arXiv-2608.28065-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2608.28065) |
@@ -4115,6 +4116,9 @@ Reading the table: the top half trades **fidelity against control** (diffusion v
 
 - **Perspective-Shifted Neuro-Symbolic World Models** — "Perspective-Shifted Neuro-Symbolic World Models: A Framework for Socially-Aware Robot Navigation." *arXiv* 2503.20425 (2025). [![arXiv](https://img.shields.io/badge/arXiv-2503.20425-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2503.20425)
   > Combines neuro-symbolic dynamics and perspective-shifted belief estimation for social navigation under partial observability.
+
+- **MABL** — "MABL: Bi-Level Latent-Variable World Model for Sample-Efficient Multi-Agent Reinforcement Learning." *AAMAS* (2024). [![arXiv](https://img.shields.io/badge/arXiv-2304.06011-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2304.06011) [![GitHub](https://img.shields.io/badge/GitHub-Code-181717?logo=github&logoColor=white)](https://github.com/aravindvenu7/MABL)
+  > Learns a bi-level latent world model, with a global latent state used during centralized training and per-agent latent states for decentralized execution, to improve sample efficiency in multi-agent RL.
 
 - **Grounded Answers for Multi-agent Decision-making Problem through Generative World Model** — *arXiv* 2410.02664 (2024). [![arXiv](https://img.shields.io/badge/arXiv-2410.02664-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2410.02664)
   > Combines language-guided reward modeling and visual transition simulation to train multi-agent policies and generate grounded interaction sequences.
